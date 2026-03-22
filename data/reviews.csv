@@ -1,0 +1,501 @@
+user_id,movie_id,review,sentiment,timestamp
+34,68,Brilliant!,positive,1744880742
+180,1,Brilliant!,positive,1647468368
+47,29,Highly recommend!,positive,1682905774
+82,60,It was decent.,neutral,1664240719
+194,1,Watchable.,neutral,1667121841
+80,14,Watchable.,neutral,1695800684
+56,43,Had its moments.,neutral,1704192021
+162,62,Brilliant!,positive,1674727424
+101,11,It was decent.,neutral,1722123143
+93,9,It was decent.,neutral,1748279089
+112,37,Highly recommend!,positive,1686710736
+51,43,It was decent.,neutral,1652786844
+182,20,One of the best films ever made.,positive,1657753612
+78,20,Disappointing.,negative,1651791919
+178,4,Pretty average overall.,neutral,1649807152
+114,18,Pretty average overall.,neutral,1620001028
+3,61,One of the best films ever made.,positive,1724286662
+83,47,Highly recommend!,positive,1744345552
+194,11,It was decent.,neutral,1741414521
+150,76,It was decent.,neutral,1602596205
+22,14,Had its moments.,neutral,1707087126
+84,63,A masterpiece!,positive,1711072519
+74,69,"Not bad, not great.",neutral,1720518935
+180,18,Pretty average overall.,neutral,1688850528
+151,52,Had its moments.,neutral,1634132176
+14,73,Highly recommend!,positive,1743515016
+12,3,Brilliant!,positive,1631006691
+196,45,Brilliant!,positive,1726267699
+63,29,Brilliant!,positive,1735102336
+96,3,Absolutely loved it!,positive,1686090266
+32,57,One of the best films ever made.,positive,1602894646
+183,46,Had its moments.,neutral,1739939769
+106,16,Had its moments.,neutral,1633083100
+75,78,Had its moments.,neutral,1709791664
+73,35,"Not bad, not great.",neutral,1603999301
+20,54,Absolutely loved it!,positive,1676038817
+110,8,Had its moments.,neutral,1714492013
+26,35,Pretty average overall.,neutral,1662013422
+148,74,Highly recommend!,positive,1659712043
+197,16,Didn't enjoy it much.,negative,1647731723
+76,24,Brilliant!,positive,1727203623
+26,47,Absolutely loved it!,positive,1687148673
+99,54,Highly recommend!,positive,1710471725
+194,73,Brilliant!,positive,1682018776
+43,55,Brilliant!,positive,1713567144
+160,60,One of the best films ever made.,positive,1711157468
+145,29,"Not bad, not great.",neutral,1632810096
+174,40,Pretty average overall.,neutral,1714840378
+131,23,Brilliant!,positive,1629449045
+104,14,A masterpiece!,positive,1694323545
+168,46,Disappointing.,negative,1684176714
+50,77,One of the best films ever made.,positive,1628992798
+192,72,A masterpiece!,positive,1656709446
+178,37,Brilliant!,positive,1608220973
+147,1,Overrated.,negative,1726577193
+4,64,Highly recommend!,positive,1746712412
+32,76,Highly recommend!,positive,1675006334
+161,50,Disappointing.,negative,1713518305
+95,25,It was decent.,neutral,1602929709
+48,44,Watchable.,neutral,1672286321
+32,44,A masterpiece!,positive,1623742136
+115,11,Watchable.,neutral,1681406389
+15,24,Had its moments.,neutral,1692435688
+150,35,Brilliant!,positive,1708261662
+54,26,Brilliant!,positive,1649270112
+15,26,Pretty average overall.,neutral,1629643573
+50,72,Watchable.,neutral,1736125730
+135,4,One of the best films ever made.,positive,1624514594
+138,39,It was decent.,neutral,1604398455
+77,17,Pretty average overall.,neutral,1716880386
+32,19,Disappointing.,negative,1713850102
+95,55,Had its moments.,neutral,1605168920
+137,54,One of the best films ever made.,positive,1649153644
+106,44,A masterpiece!,positive,1662926898
+7,32,Highly recommend!,positive,1706761041
+137,29,Didn't enjoy it much.,negative,1711584651
+172,59,It was decent.,neutral,1676954877
+137,49,"Not bad, not great.",neutral,1637814044
+52,52,"Not bad, not great.",neutral,1722047855
+19,50,One of the best films ever made.,positive,1737587317
+76,44,One of the best films ever made.,positive,1735428280
+156,27,Watchable.,neutral,1620785538
+85,16,A masterpiece!,positive,1624734587
+87,53,It was decent.,neutral,1659554309
+164,63,Pretty average overall.,neutral,1643853440
+74,62,"Not bad, not great.",neutral,1677010156
+104,58,Pretty average overall.,neutral,1741931262
+49,57,"Not bad, not great.",neutral,1689738652
+15,73,One of the best films ever made.,positive,1653529855
+51,52,Pretty average overall.,neutral,1726702606
+75,8,Highly recommend!,positive,1675859772
+16,60,Had its moments.,neutral,1722551171
+164,74,"Not bad, not great.",neutral,1732042577
+173,25,Brilliant!,positive,1674086395
+114,68,Highly recommend!,positive,1731434618
+20,30,One of the best films ever made.,positive,1631764026
+79,35,Overrated.,negative,1658587359
+169,49,Brilliant!,positive,1674618887
+159,21,It was decent.,neutral,1669518128
+79,68,"Not bad, not great.",neutral,1642614262
+37,28,Watchable.,neutral,1643713971
+113,16,Highly recommend!,positive,1646765410
+51,61,It was decent.,neutral,1689592438
+197,37,"Not bad, not great.",neutral,1712315570
+106,15,Overrated.,negative,1655507477
+112,60,Absolutely loved it!,positive,1638056965
+50,66,Highly recommend!,positive,1654025651
+49,1,Watchable.,neutral,1620809952
+180,39,Disappointing.,negative,1657067192
+193,40,Watchable.,neutral,1628532993
+169,26,Highly recommend!,positive,1615432310
+52,27,Absolutely loved it!,positive,1731790702
+6,38,Brilliant!,positive,1625561810
+126,52,"Not bad, not great.",neutral,1723242296
+136,47,Had its moments.,neutral,1606188400
+80,73,Had its moments.,neutral,1713834115
+125,4,Absolutely loved it!,positive,1736991941
+30,23,Pretty average overall.,neutral,1704042418
+173,61,Highly recommend!,positive,1672769143
+94,12,Had its moments.,neutral,1670447476
+43,34,Had its moments.,neutral,1633193181
+123,9,It was decent.,neutral,1731869844
+6,30,One of the best films ever made.,positive,1709826165
+85,37,Watchable.,neutral,1658313793
+39,19,Pretty average overall.,neutral,1744792041
+13,10,Had its moments.,neutral,1673545274
+56,31,A masterpiece!,positive,1743774847
+180,50,Absolutely loved it!,positive,1624332567
+116,68,"Not bad, not great.",neutral,1643756252
+181,15,One of the best films ever made.,positive,1640861756
+146,13,Could be better.,negative,1742034810
+83,66,Highly recommend!,positive,1615025621
+56,61,Pretty average overall.,neutral,1735462361
+49,41,Highly recommend!,positive,1647118165
+41,42,Didn't enjoy it much.,negative,1656475193
+69,7,Highly recommend!,positive,1679519758
+165,8,Had its moments.,neutral,1707197202
+99,39,Highly recommend!,positive,1728228502
+98,69,"Not bad, not great.",neutral,1607579474
+178,20,Had its moments.,neutral,1690064239
+154,9,Brilliant!,positive,1629841189
+124,42,Brilliant!,positive,1616353321
+60,50,Brilliant!,positive,1628552276
+81,40,One of the best films ever made.,positive,1642712783
+128,23,"Not bad, not great.",neutral,1729887032
+65,75,Had its moments.,neutral,1657302955
+39,46,Watchable.,neutral,1701022076
+88,46,Disappointing.,negative,1732749868
+137,75,"Not bad, not great.",neutral,1651087182
+169,78,Absolutely loved it!,positive,1685538540
+200,8,Had its moments.,neutral,1713388561
+179,73,Had its moments.,neutral,1625664288
+84,72,One of the best films ever made.,positive,1653685562
+24,37,Highly recommend!,positive,1669741422
+107,30,Had its moments.,neutral,1656850651
+55,65,Didn't enjoy it much.,negative,1692447241
+156,74,Overrated.,negative,1620135680
+91,23,Didn't enjoy it much.,negative,1709844703
+61,68,"Not bad, not great.",neutral,1602378692
+46,43,Could be better.,negative,1718687076
+29,68,Brilliant!,positive,1737349417
+34,16,"Not bad, not great.",neutral,1710603817
+89,65,It was decent.,neutral,1651603793
+42,54,One of the best films ever made.,positive,1603788941
+78,8,"Not bad, not great.",neutral,1683527590
+29,30,Watchable.,neutral,1698937100
+166,10,A masterpiece!,positive,1728596148
+56,42,Pretty average overall.,neutral,1656811901
+87,20,Absolutely loved it!,positive,1629833102
+196,71,Highly recommend!,positive,1603618176
+85,65,One of the best films ever made.,positive,1640964534
+106,45,Watchable.,neutral,1687879506
+24,32,It was decent.,neutral,1660969327
+6,40,Brilliant!,positive,1742883038
+60,43,Brilliant!,positive,1651119130
+195,14,Pretty average overall.,neutral,1688887863
+116,73,Had its moments.,neutral,1693767973
+89,7,It was decent.,neutral,1627816898
+162,7,Had its moments.,neutral,1649352051
+36,46,Pretty average overall.,neutral,1643286482
+113,8,Overrated.,negative,1672079612
+48,56,Watchable.,neutral,1729968800
+2,41,"Not bad, not great.",neutral,1726809958
+5,10,Brilliant!,positive,1666193516
+195,54,It was decent.,neutral,1735214988
+84,17,It was decent.,neutral,1653540026
+183,28,Absolutely loved it!,positive,1717019458
+178,38,Absolutely loved it!,positive,1657210779
+47,67,It was decent.,neutral,1737757179
+95,65,Had its moments.,neutral,1669995804
+83,55,One of the best films ever made.,positive,1622383814
+195,65,"Not bad, not great.",neutral,1683447636
+46,65,"Not bad, not great.",neutral,1711601996
+112,8,A masterpiece!,positive,1614200268
+101,40,Had its moments.,neutral,1724365961
+46,46,Could be better.,negative,1733785815
+5,15,One of the best films ever made.,positive,1746466193
+98,46,A masterpiece!,positive,1698861637
+68,7,Absolutely loved it!,positive,1741603376
+157,15,One of the best films ever made.,positive,1718545553
+120,73,Watchable.,neutral,1644385650
+66,52,"Not bad, not great.",neutral,1601116035
+35,74,A masterpiece!,positive,1728652883
+46,39,Pretty average overall.,neutral,1746143050
+97,75,Had its moments.,neutral,1625927434
+18,46,One of the best films ever made.,positive,1701253379
+101,42,Brilliant!,positive,1724846489
+160,39,Highly recommend!,positive,1682695685
+84,64,One of the best films ever made.,positive,1670559713
+53,46,"Not bad, not great.",neutral,1723151727
+69,34,One of the best films ever made.,positive,1655268507
+5,30,It was decent.,neutral,1620648421
+109,17,Pretty average overall.,neutral,1658192044
+112,44,One of the best films ever made.,positive,1654390009
+52,29,Had its moments.,neutral,1748419782
+129,51,Brilliant!,positive,1746967882
+110,66,Overrated.,negative,1634910689
+165,17,It was decent.,neutral,1690002586
+176,23,Brilliant!,positive,1691022137
+59,73,Watchable.,neutral,1705661960
+185,21,Had its moments.,neutral,1743736623
+89,48,Overrated.,negative,1707271327
+121,55,"Not bad, not great.",neutral,1706879773
+157,24,Pretty average overall.,neutral,1635942783
+18,33,Watchable.,neutral,1693792140
+88,60,One of the best films ever made.,positive,1691637740
+2,37,Pretty average overall.,neutral,1728165609
+118,22,Didn't enjoy it much.,negative,1693424162
+102,28,A masterpiece!,positive,1656536798
+200,71,Highly recommend!,positive,1687853828
+124,69,Had its moments.,neutral,1686033181
+145,42,One of the best films ever made.,positive,1607782787
+187,51,Had its moments.,neutral,1664515126
+195,71,Watchable.,neutral,1713381095
+92,21,Absolutely loved it!,positive,1684691394
+56,74,Could be better.,negative,1638842821
+163,27,Had its moments.,neutral,1740460815
+169,66,Brilliant!,positive,1669796468
+173,10,Watchable.,neutral,1642399574
+100,35,Had its moments.,neutral,1666777523
+178,70,"Not bad, not great.",neutral,1601156448
+142,29,Overrated.,negative,1644738873
+76,71,Highly recommend!,positive,1726540568
+177,57,It was decent.,neutral,1708501164
+194,36,"Not bad, not great.",neutral,1736292826
+129,73,Brilliant!,positive,1636301376
+72,47,Absolutely loved it!,positive,1660135238
+70,67,Pretty average overall.,neutral,1705403685
+181,25,Watchable.,neutral,1643934151
+127,47,Had its moments.,neutral,1699804705
+127,56,It was decent.,neutral,1698561143
+139,17,Pretty average overall.,neutral,1673178553
+17,4,Not my cup of tea.,negative,1612288467
+157,46,Pretty average overall.,neutral,1641329459
+136,10,A masterpiece!,positive,1650055555
+195,48,Didn't enjoy it much.,negative,1731668220
+21,26,One of the best films ever made.,positive,1707222165
+179,16,"Not bad, not great.",neutral,1606694104
+113,76,Absolutely loved it!,positive,1685930558
+106,54,Had its moments.,neutral,1698987407
+82,42,It was decent.,neutral,1744241496
+94,39,Brilliant!,positive,1732669281
+14,7,Disappointing.,negative,1675880497
+44,39,Had its moments.,neutral,1724253121
+144,12,"Not bad, not great.",neutral,1742027323
+93,24,Highly recommend!,positive,1663604527
+3,18,Brilliant!,positive,1636353909
+37,36,It was decent.,neutral,1690037747
+29,71,Had its moments.,neutral,1741479641
+14,15,Not my cup of tea.,negative,1632162845
+132,49,Highly recommend!,positive,1737477872
+178,13,"Not bad, not great.",neutral,1733371649
+91,4,Pretty average overall.,neutral,1720561935
+118,67,One of the best films ever made.,positive,1727507753
+15,62,It was decent.,neutral,1628524947
+93,71,Highly recommend!,positive,1712135867
+18,36,Overrated.,negative,1702239096
+164,14,Had its moments.,neutral,1733108575
+121,35,Watchable.,neutral,1627436701
+116,54,Had its moments.,neutral,1624823584
+148,53,Disappointing.,negative,1647635500
+48,21,Watchable.,neutral,1633707801
+36,57,Pretty average overall.,neutral,1612702080
+73,4,"Not bad, not great.",neutral,1615332655
+74,75,One of the best films ever made.,positive,1628516463
+100,26,Had its moments.,neutral,1731941349
+121,12,"Not bad, not great.",neutral,1671381879
+95,77,Absolutely loved it!,positive,1673431070
+13,28,Disappointing.,negative,1642673841
+181,32,"Not bad, not great.",neutral,1665724062
+25,33,It was decent.,neutral,1658462087
+89,20,Pretty average overall.,neutral,1617356434
+106,8,Could be better.,negative,1672964006
+93,44,Brilliant!,positive,1622819834
+172,24,Absolutely loved it!,positive,1726417719
+190,74,Absolutely loved it!,positive,1647669204
+66,69,Absolutely loved it!,positive,1690147771
+105,38,"Not bad, not great.",neutral,1673367279
+194,53,One of the best films ever made.,positive,1620426136
+78,17,Watchable.,neutral,1611947640
+41,16,It was decent.,neutral,1605657064
+57,27,Absolutely loved it!,positive,1708446313
+23,24,Disappointing.,negative,1720756982
+121,46,Brilliant!,positive,1665272241
+13,17,It was decent.,neutral,1633251866
+21,27,"Not bad, not great.",neutral,1643431547
+78,35,Brilliant!,positive,1605397531
+89,35,Highly recommend!,positive,1748732791
+151,47,One of the best films ever made.,positive,1689124748
+64,69,Watchable.,neutral,1722086554
+2,36,It was decent.,neutral,1609754902
+54,64,"Not bad, not great.",neutral,1666662736
+104,45,Watchable.,neutral,1694822184
+77,7,"Not bad, not great.",neutral,1725111291
+15,59,Highly recommend!,positive,1686493429
+17,64,Pretty average overall.,neutral,1691497352
+151,6,Highly recommend!,positive,1615719630
+62,76,One of the best films ever made.,positive,1685715676
+1,23,One of the best films ever made.,positive,1628856028
+115,9,It was decent.,neutral,1728870380
+95,41,Brilliant!,positive,1743964665
+110,49,Pretty average overall.,neutral,1601331174
+160,12,Absolutely loved it!,positive,1636410403
+122,34,One of the best films ever made.,positive,1612605274
+12,49,Could be better.,negative,1644291096
+95,5,A masterpiece!,positive,1740842538
+17,18,Watchable.,neutral,1747019570
+62,11,Watchable.,neutral,1746201250
+195,33,"Not bad, not great.",neutral,1670945746
+65,40,Not my cup of tea.,negative,1657473346
+35,23,"Not bad, not great.",neutral,1710755248
+135,72,Pretty average overall.,neutral,1632755744
+195,67,Had its moments.,neutral,1678525739
+33,50,A masterpiece!,positive,1671520998
+158,1,Brilliant!,positive,1649217918
+196,27,"Not bad, not great.",neutral,1621120870
+7,54,A masterpiece!,positive,1681031405
+32,12,One of the best films ever made.,positive,1717235189
+190,73,Had its moments.,neutral,1733819450
+167,2,Watchable.,neutral,1728350391
+36,53,Watchable.,neutral,1718350143
+51,71,"Not bad, not great.",neutral,1603191891
+112,33,It was decent.,neutral,1738324875
+59,71,"Not bad, not great.",neutral,1635787493
+65,17,Disappointing.,negative,1724783026
+174,8,"Not bad, not great.",neutral,1747237744
+93,67,Pretty average overall.,neutral,1605157225
+173,74,Pretty average overall.,neutral,1617053077
+158,70,Watchable.,neutral,1636232258
+57,62,Watchable.,neutral,1678136613
+139,14,Pretty average overall.,neutral,1701340600
+102,43,One of the best films ever made.,positive,1717681524
+155,13,Absolutely loved it!,positive,1709102092
+63,23,Pretty average overall.,neutral,1602946618
+90,50,A masterpiece!,positive,1690569234
+174,7,Had its moments.,neutral,1638028580
+35,37,It was decent.,neutral,1722135682
+92,26,A masterpiece!,positive,1669044538
+171,64,Highly recommend!,positive,1601890547
+168,27,Disappointing.,negative,1620033293
+52,37,Absolutely loved it!,positive,1658318909
+41,67,Had its moments.,neutral,1609344084
+93,31,A masterpiece!,positive,1622762065
+172,77,It was decent.,neutral,1713617570
+17,61,Could be better.,negative,1722462381
+87,29,Not my cup of tea.,negative,1648901550
+1,68,One of the best films ever made.,positive,1680325106
+86,67,Pretty average overall.,neutral,1726114386
+39,70,Brilliant!,positive,1681347907
+183,41,Had its moments.,neutral,1703449685
+122,57,Highly recommend!,positive,1669767809
+114,72,A masterpiece!,positive,1602040734
+129,72,"Not bad, not great.",neutral,1657582885
+48,17,Not my cup of tea.,negative,1734333793
+61,17,A masterpiece!,positive,1674559692
+146,10,Had its moments.,neutral,1687977111
+157,22,Brilliant!,positive,1655375543
+29,56,Watchable.,neutral,1647625621
+1,46,Brilliant!,positive,1657752390
+3,62,Brilliant!,positive,1702671091
+112,69,Absolutely loved it!,positive,1698881168
+32,20,Had its moments.,neutral,1720808240
+4,15,Highly recommend!,positive,1643607406
+160,36,It was decent.,neutral,1694328944
+39,15,Pretty average overall.,neutral,1702159388
+44,57,It was decent.,neutral,1726564418
+10,49,Disappointing.,negative,1737830782
+100,27,Brilliant!,positive,1674452190
+153,70,Pretty average overall.,neutral,1676476011
+188,77,Overrated.,negative,1650490214
+64,17,"Not bad, not great.",neutral,1664185771
+10,14,Had its moments.,neutral,1608343534
+156,33,Watchable.,neutral,1700608777
+72,18,Pretty average overall.,neutral,1619564031
+152,69,"Not bad, not great.",neutral,1627261441
+26,59,It was decent.,neutral,1684531580
+172,6,Watchable.,neutral,1726977678
+171,20,Pretty average overall.,neutral,1746202314
+184,17,Had its moments.,neutral,1720000112
+45,58,Didn't enjoy it much.,negative,1730970060
+186,64,"Not bad, not great.",neutral,1649294325
+98,25,A masterpiece!,positive,1636917196
+2,35,"Not bad, not great.",neutral,1670004014
+111,65,Watchable.,neutral,1749762435
+145,16,One of the best films ever made.,positive,1660780819
+23,9,It was decent.,neutral,1697486318
+110,1,Didn't enjoy it much.,negative,1623724257
+171,3,Watchable.,neutral,1684278048
+146,44,Could be better.,negative,1721293422
+104,33,Brilliant!,positive,1671055000
+109,55,Brilliant!,positive,1627427570
+184,53,Watchable.,neutral,1670237258
+41,58,It was decent.,neutral,1635838764
+42,10,It was decent.,neutral,1725650574
+97,38,Pretty average overall.,neutral,1655247448
+32,49,A masterpiece!,positive,1696714043
+57,8,Pretty average overall.,neutral,1695451313
+22,15,Pretty average overall.,neutral,1695570370
+80,1,Absolutely loved it!,positive,1706885832
+109,28,Had its moments.,neutral,1633226618
+108,6,Pretty average overall.,neutral,1731839169
+3,29,One of the best films ever made.,positive,1692483763
+119,4,A masterpiece!,positive,1702601735
+197,18,Brilliant!,positive,1734309726
+109,21,Absolutely loved it!,positive,1606037646
+53,68,Absolutely loved it!,positive,1645065718
+165,25,Watchable.,neutral,1708254083
+23,70,"Not bad, not great.",neutral,1621492214
+41,64,Watchable.,neutral,1697403172
+110,60,Could be better.,negative,1652265975
+57,44,A masterpiece!,positive,1643274551
+1,11,One of the best films ever made.,positive,1608474644
+13,69,Watchable.,neutral,1626898304
+39,9,Overrated.,negative,1710576510
+182,11,"Not bad, not great.",neutral,1745024227
+32,8,One of the best films ever made.,positive,1619259168
+71,43,"Not bad, not great.",neutral,1632489929
+36,38,One of the best films ever made.,positive,1722909649
+116,19,One of the best films ever made.,positive,1685954027
+31,23,Brilliant!,positive,1682687708
+137,73,One of the best films ever made.,positive,1743124041
+31,40,Pretty average overall.,neutral,1628434540
+147,8,Didn't enjoy it much.,negative,1664420266
+80,44,Had its moments.,neutral,1714080022
+162,59,Overrated.,negative,1687527023
+25,13,Overrated.,negative,1616045764
+35,58,Had its moments.,neutral,1724633451
+15,49,Absolutely loved it!,positive,1610029668
+89,13,It was decent.,neutral,1721362816
+74,19,Highly recommend!,positive,1709756473
+28,39,Absolutely loved it!,positive,1717919723
+66,45,Could be better.,negative,1681052600
+139,57,Had its moments.,neutral,1641384512
+122,60,It was decent.,neutral,1694290918
+78,48,Pretty average overall.,neutral,1711770812
+158,50,"Not bad, not great.",neutral,1680497278
+161,21,"Not bad, not great.",neutral,1674607895
+80,6,A masterpiece!,positive,1708575041
+180,66,Could be better.,negative,1607729401
+8,41,Absolutely loved it!,positive,1666616828
+173,2,Overrated.,negative,1695752050
+92,42,Pretty average overall.,neutral,1640427167
+14,17,It was decent.,neutral,1702453550
+70,40,A masterpiece!,positive,1748789416
+122,55,Watchable.,neutral,1701021794
+164,16,Highly recommend!,positive,1664127156
+19,51,Absolutely loved it!,positive,1730720385
+10,63,Highly recommend!,positive,1706031653
+18,57,Didn't enjoy it much.,negative,1630433609
+199,16,Not my cup of tea.,negative,1634579286
+114,13,"Not bad, not great.",neutral,1740585284
+133,5,Watchable.,neutral,1632744272
+136,74,Had its moments.,neutral,1702047598
+1,6,Absolutely loved it!,positive,1675086947
+198,78,Watchable.,neutral,1652785641
+190,58,Had its moments.,neutral,1664449637
+146,63,"Not bad, not great.",neutral,1742571114
+153,11,It was decent.,neutral,1615096299
+36,1,One of the best films ever made.,positive,1713529172
+118,21,"Not bad, not great.",neutral,1653551405
+134,20,Didn't enjoy it much.,negative,1666070354
+45,14,Pretty average overall.,neutral,1704789478
+123,14,Disappointing.,negative,1620438592
+98,72,Absolutely loved it!,positive,1653451694
+108,51,Had its moments.,neutral,1736135346
+123,57,Watchable.,neutral,1682007859
+31,18,Didn't enjoy it much.,negative,1645849190
+104,41,A masterpiece!,positive,1676366040
+74,8,Pretty average overall.,neutral,1660285505
+43,48,Had its moments.,neutral,1614907568
+163,67,Overrated.,negative,1662311253
+176,51,Absolutely loved it!,positive,1729378790
+112,12,Absolutely loved it!,positive,1740071692
+186,69,Absolutely loved it!,positive,1617128291
+18,35,Pretty average overall.,neutral,1696850929
+17,63,Not my cup of tea.,negative,1727005855
+117,14,Pretty average overall.,neutral,1744858329
+23,49,Watchable.,neutral,1719971888
+62,10,A masterpiece!,positive,1618069366
+91,76,"Not bad, not great.",neutral,1629123113
