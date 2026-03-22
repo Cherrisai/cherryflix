@@ -1,5 +1,5 @@
 """
-CherryFlix — Netflix-Clone  |  streamlit run app.py
+CherryFlix|  streamlit run app.py
 """
 import streamlit as st
 import streamlit.components.v1 as components
