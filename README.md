@@ -4,6 +4,8 @@
 
 ---
 
+huggingface deploy:https://huggingface.co/spaces/cherrisai/movies_recommendation
+
 ## 📁 Project Structure
 
 ```
